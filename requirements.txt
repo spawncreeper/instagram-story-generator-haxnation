@@ -1,0 +1,6 @@
+# CyberPost dependencies
+Pillow>=10.0.0
+pandas>=2.0.0
+openpyxl>=3.1.0      # .xlsx read/write
+requests>=2.31.0     # Instagram API calls
+python-dotenv>=1.0.0 # .env loading

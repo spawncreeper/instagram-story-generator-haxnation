@@ -1,0 +1,6 @@
+Title,Description,Category,ScheduleTime
+Critical Zero-Day in OpenSSL Affects Millions,"A critical remote code execution vulnerability has been discovered in OpenSSL 3.x affecting millions of servers worldwide. Patch to 3.2.1 immediately.",Zero Day,
+Ransomware Group Targets Healthcare Sector,"A new ransomware strain dubbed BlackMedic is actively targeting hospital networks across Asia. Over 30 hospitals impacted in 48 hours.",Malware Alert,
+Phishing Campaign Mimics Microsoft Login Pages,"Threat actors are distributing highly convincing Microsoft 365 phishing pages via SMS. Over 50,000 credential sets stolen.",Phishing Alert,
+Supply Chain Attack Hits Popular npm Package,"Malicious code injected into 'color-utils' npm package with 2M weekly downloads. Remove and audit all projects using v4.1.x.",Supply Chain,
+APT29 Resurfaces with New Malware Framework,"Russian state-sponsored group APT29 has been observed deploying a new modular malware framework dubbed 'ShadowNet' targeting NATO member governments.",Nation State,

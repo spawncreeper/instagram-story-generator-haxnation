@@ -1,0 +1,76 @@
+# ============================================================
+# CyberPost – .gitignore
+# Protects secrets, generated files, and dev cruft.
+# ============================================================
+
+# ── Secrets & Environment ────────────────────────────────────
+.env
+.env.*
+# Allow the template to be committed
+!.env.example
+*.secret
+secrets/
+credentials/
+
+# ── Generated Output ─────────────────────────────────────────
+generated_posts/
+output/
+*.png
+*.jpg
+*.jpeg
+# Keep committed sample directories/assets if you add them later
+!backgrounds/
+!assets/
+
+# ── Background Images (may be large) ─────────────────────────
+backgrounds/*.jpg
+backgrounds/*.jpeg
+backgrounds/*.png
+backgrounds/*.webp
+
+# ── Data Files (may contain sensitive content) ───────────────
+data/*.xlsx
+data/*.xls
+data/*.csv
+# Allow committed sample data
+!data/sample_posts.csv
+
+# ── Logs ─────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ── Virtual Environments ─────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.python-version
+
+# ── IDE & OS ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Testing & Coverage ───────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
